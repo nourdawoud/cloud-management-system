@@ -43,13 +43,13 @@ After the required features are implemented and tested, the team may add:
 
 Each member should work on their own branch:
 
-| Branch | Responsibility |
-|---|---|
-| `feature/vm-management` | QEMU VM creation, configuration, and listing |
-| `feature/docker-images` | Dockerfile creation, image building, listing, searching, and pulling |
-| `feature/container-management` | Listing and stopping containers |
-| `feature/web-dashboard` | Flask routes, dashboard pages, and navigation |
-| `feature/monitoring-testing` | Resource monitoring, logs, testing, error handling, and documentation |
+| Team member | Branch | Responsibility |
+|---|---|---|
+| Abdullah | `feature/vm-management` | QEMU VM creation, configuration, and listing |
+| Noor | `feature/docker-images` | Dockerfile creation, image building, listing, searching, and pulling |
+| You (repository owner) | `feature/web-dashboard` | Flask routes, dashboard pages, and navigation; coordinate integration |
+| Nada | `feature/container-management` | Listing and stopping containers |
+| Abdelrahman | `feature/monitoring-testing` | Testing, error handling, documentation, and optional monitoring enhancements |
 
 ## Suggested project structure
 
