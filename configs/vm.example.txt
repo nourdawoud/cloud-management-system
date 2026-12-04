@@ -1,0 +1,6 @@
+# Replace iso with your actual local ISO path.
+name=cloudsphere-demo
+cpu=1
+memory=512
+disk_size=2G
+iso=C:\path\to\bootable.iso
