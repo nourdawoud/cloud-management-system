@@ -1,0 +1,48 @@
+test_health_independent (test_baseline.CommandTests.test_health_independent) ... ok
+test_missing_executable (test_baseline.CommandTests.test_missing_executable) ... ok
+test_stderr (test_baseline.CommandTests.test_stderr) ... ok
+test_success_and_no_shell (test_baseline.CommandTests.test_success_and_no_shell) ... ok
+test_timeout (test_baseline.CommandTests.test_timeout) ... ok
+test_all_containers (test_baseline.DockerTests.test_all_containers) ... ok
+test_build_relative_path (test_baseline.DockerTests.test_build_relative_path) ... ok
+test_create_dockerfile (test_baseline.DockerTests.test_create_dockerfile) ... ok
+test_delete (test_baseline.DockerTests.test_delete) ... ok
+test_dockerhub_search (test_baseline.DockerTests.test_dockerhub_search) ... ok
+test_empty_path_or_content (test_baseline.DockerTests.test_empty_path_or_content) ... ok
+test_explicit_overwrite (test_baseline.DockerTests.test_explicit_overwrite) ... ok
+test_invalid_tokens_never_execute (test_baseline.DockerTests.test_invalid_tokens_never_execute) ... ok
+test_list_images (test_baseline.DockerTests.test_list_images) ... ok
+test_no_unconfirmed_overwrite (test_baseline.DockerTests.test_no_unconfirmed_overwrite) ... ok
+test_pull (test_baseline.DockerTests.test_pull) ... ok
+test_running_containers (test_baseline.DockerTests.test_running_containers) ... ok
+test_search_name_tag (test_baseline.DockerTests.test_search_name_tag) ... ok
+test_stop (test_baseline.DockerTests.test_stop) ... ok
+test_host_resource_guard (test_baseline.HostTests.test_host_resource_guard) ... ok
+test_config_comments_and_blank_lines (test_baseline.VMTests.test_config_comments_and_blank_lines) ... ok
+test_config_launch (test_baseline.VMTests.test_config_launch) ... ok
+test_config_rejects_bad_entries (test_baseline.VMTests.test_config_rejects_bad_entries) ... ok
+test_early_vm_failure (test_baseline.VMTests.test_early_vm_failure) ... ok
+test_interactive_unique_disks_and_nonblocking_launch (test_baseline.VMTests.test_interactive_unique_disks_and_nonblocking_launch) ... ok
+test_invalid_cpu_ram_iso_name (test_baseline.VMTests.test_invalid_cpu_ram_iso_name) ... ok
+test_invalid_disk (test_baseline.VMTests.test_invalid_disk) ... ok
+test_valid_inputs (test_baseline.VMTests.test_valid_inputs) ... ok
+test_low_ram (test_development.MonitoringTests.test_low_ram) ... ok
+test_real_snapshot (test_development.MonitoringTests.test_real_snapshot) ... ok
+test_rules (test_development.MonitoringTests.test_rules) ... ok
+test_actions (test_development.NewDockerTests.test_actions) ... ok
+test_invalid_limits (test_development.NewDockerTests.test_invalid_limits) ... ok
+test_run_local_only (test_development.NewDockerTests.test_run_local_only) ... ok
+test_utf8_and_logs (test_development.NewDockerTests.test_utf8_and_logs) ... ok
+test_delete_stopped (test_development.RegistryTests.test_delete_stopped) ... ok
+test_ignore_unmanaged_and_traversal (test_development.RegistryTests.test_ignore_unmanaged_and_traversal) ... ok
+test_list_stopped (test_development.RegistryTests.test_list_stopped) ... ok
+test_pid_reuse (test_development.RegistryTests.test_pid_reuse) ... ok
+test_refuse_unexpected_file (test_development.RegistryTests.test_refuse_unexpected_file) ... ok
+test_start_disk (test_development.RegistryTests.test_start_disk) ... ok
+test_unverified_pid_blocks_delete_and_stop (test_development.RegistryTests.test_unverified_pid_blocks_delete_and_stop) ... ok
+test_verified_force_stop (test_development.RegistryTests.test_verified_force_stop) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 0.304s
+
+OK
