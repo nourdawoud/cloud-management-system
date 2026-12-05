@@ -118,7 +118,7 @@ class VMTests(unittest.TestCase):
         b = v.create_vm(2,2048,'10G',str(self.iso),'demo',self.folder/'vms')
         self.assertNotEqual(a['disk'],b['disk']); self.assertEqual(a['pid'],42)
         args = popen.call_args.args[0]
-        self.assertIn(str(self.iso),args); self.assertNotIn('-nographic',args)
+        self.assertIn(str(self.iso.resolve()),args); self.assertNotIn('-nographic',args)
         self.assertNotIn('shell',popen.call_args.kwargs)
         self.assertEqual(run.call_args.args[0][-1],'10G')
 
